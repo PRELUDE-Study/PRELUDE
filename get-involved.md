@@ -15,22 +15,15 @@ form_url: ""
 
 We want to hear from mothers and families about pregnancy, medicines, vaccines and children's breathing.
 
-<mark class="todo">TODO: describe what taking part involves (e.g. survey, interview, focus group), who can join, how long it takes, and whether people are paid for their time.</mark>
-
-You can also join our [public advisory group (PPIE)](ppie.html).
-
-## Students
-
-We offer student projects linked to PRELUDE, including a systematic review on interventions to prevent childhood asthma (MPH).
-
-<mark class="todo">TODO: list current projects and how to apply.</mark>
+What parents think about preschool wheeze?
+Their views on medications or vaccination during pregnancy?
 
 ## PhD students and research assistants
 
-We are building a research group. <mark class="todo">TODO: add vacancies and links when posts are advertised.</mark>
+We are building a research group.
+- Research Assistant (36 months): On progress
+- PhD student (3-4 years): We are currently accepting PhD students.
 
 ## Researchers and collaborators
 
 We welcome collaboration with researchers, clinicians and charities working on child lung health. [Get in touch](contact.html).
-
-> **Your information:** <mark class="todo">TODO: add a link to the privacy notice / participant information sheet before collecting any personal data.</mark>
