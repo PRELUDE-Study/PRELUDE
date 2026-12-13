@@ -24,9 +24,7 @@ Unfortunately, some of them experience premature death from asthma.
 
 Most research looks at treating wheeze once it starts. We asks a different question: **can we prevent it before it begins?**
 
-<!-- To add a photo: upload it to the assets/images folder, then replace the box below with:
-![Short description of the photo](assets/images/your-photo.jpg) -->
-<div class="photo-placeholder">Photo goes here</div>
+[Overview of the project](assets/images/project_overview.png)
 
 ## How we are doing it
 
