@@ -24,7 +24,7 @@ Unfortunately, some of them experience premature death from asthma.
 
 Most research looks at treating wheeze once it starts. We asks a different question: **can we prevent it before it begins?**
 
-[Overview of the project](assets/images/project_overview.png)
+![Overview of the project](assets/images/project_overview.png)
 
 ## How we are doing it
 
