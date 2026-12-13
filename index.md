@@ -18,7 +18,7 @@ goals:
 
 ## Why this matters
 
-Wheeze is common in young children. <mark class="todo">TODO: add one or two sentences on how many preschool children are affected and why it matters for families and the NHS.</mark>
+Wheeze is common in young children.
 
 Most research looks at treating wheeze once it starts. PRELUDE asks a different question: **can we prevent it before it begins?**
 
